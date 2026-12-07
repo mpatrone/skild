@@ -8,6 +8,9 @@
   "files.readonlyInclude": {
     "**/routeTree.gen.ts": true
   },
+  "json.schemaDownload.trustedDomains": {
+    "https://biomejs.dev/schemas/2.6.10/schema.json": true
+  },
   "[javascript]": {
     "editor.defaultFormatter": "biomejs.biome"
   },
@@ -18,7 +21,7 @@
     "editor.defaultFormatter": "biomejs.biome"
   },
   "[typescriptreact]": {
-    "editor.defaultFormatter": "esbenp.prettier-vscode"
+    "editor.defaultFormatter": "biomejs.biome"
   },
   "[json]": {
     "editor.defaultFormatter": "biomejs.biome"
